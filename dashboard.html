@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Dashboard ZPPI | Pemetaan Potensi Ikan</title>
+    <!-- Leaflet CSS & JS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Leaflet FullScreen -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.fullscreen/2.0.0/Control.FullScreen.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.fullscreen/2.0.0/Control.FullScreen.js"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-fish"></i> ZPPI Dashboard</h2>
+                <p>Perairan Indonesia</p>
+            </div>
+            <div class="control-group">
+                <label><i class="fas fa-layer-group"></i> Parameter Tampil</label>
+                <select id="layerSelect">
+                    <option value="basemap">🗺️ Peta Dasar</option>
+                    <option value="sst">🌡️ Suhu Permukaan Laut (NOAA)</option>
+                    <option value="zppi">🎯 ZPPI (Model Simulasi)</option>
+                    <option value="upwelling">🌊 Deteksi Upwelling</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label><i class="fas fa-calendar"></i> Tanggal Simulasi</label>
+                <input type="date" id="datePicker" value="2025-04-15">
+                <button id="refreshBtn"><i class="fas fa-sync-alt"></i> Refresh Data</button>
+            </div>
+            <div class="info-box">
+                <h3><i class="fas fa-chart-simple"></i> Keterangan ZPPI</h3>
+                <ul>
+                    <li><span class="color-box red"></span> Prioritas Tinggi</li>
+                    <li><span class="color-box orange"></span> Prioritas Sedang</li>
+                    <li><span class="color-box yellow"></span> Prioritas Rendah</li>
+                    <li><span class="color-box cyan"></span> Upwelling terdeteksi</li>
+                </ul>
+                <p><i class="fas fa-info-circle"></i> Model: SPL 28-30°C + Klorofil >0.3 mg/m³ + gradien termal.</p>
+                <p class="note"><i class="fas fa-satellite"></i> Data SST real-time dari NOAA. ZPPI simulasi untuk demo.</p>
+            </div>
+            <div class="footer-sidebar">
+                <a href="index.html"><i class="fas fa-home"></i> Kembali ke Beranda</a>
+            </div>
+        </div>
+
+        <!-- Peta -->
+        <div id="map"></div>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

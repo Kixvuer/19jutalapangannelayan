@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZPPI Dashboard | Pemetaan Potensi Ikan Indonesia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-fish"></i>
+                <span>ZPPI<span class="highlight"> Nusantara</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#features">Fitur</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="dashboard.html" class="btn-dashboard">Dashboard</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Zona Potensi Penangkapan Ikan <span class="accent">Real-time</span></h1>
+                <p>Dashboard interaktif berbasis data satelit untuk nelayan dan pengelola perikanan Indonesia. Deteksi upwelling, suhu laut, dan klorofil-a secara visual.</p>
+                <div class="hero-buttons">
+                    <a href="dashboard.html" class="btn primary"><i class="fas fa-map-marked-alt"></i> Buka Dashboard</a>
+                    <a href="#features" class="btn secondary"><i class="fas fa-info-circle"></i> Pelajari</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="number">10+</span>
+                        <span class="label">Parameter Oseanografi</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">WPP</span>
+                        <span class="label">Seluruh Indonesia</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">Real-time</span>
+                        <span class="label">Update Data</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://placehold.co/500x400/0a2f44/white?text=Ilustrasi+Peta+ZPPI" alt="Peta ZPPI">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Fitur Unggulan Dashboard</h2>
+                <p>Akses data oseanografi terkini untuk perairan Indonesia</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-water"></i>
+                    <h3>Suhu Permukaan Laut</h3>
+                    <p>Data SPL real-time dari NOAA (AVHRR, MODIS) dengan resolusi 4km.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Klorofil-a</h3>
+                    <p>Konsentrasi klorofil sebagai indikator kesuburan perairan.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Deteksi Upwelling</h3>
+                    <p>Identifikasi otomatis fenomena naiknya air dingin kaya nutrisi.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-fish"></i>
+                    <h3>Model ZPPI</h3>
+                    <p>Overlay SPL + klorofil + gradien termal untuk prioritas penangkapan.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Data Historis</h3>
+                    <p>Pilih tanggal untuk melihat simulasi pola musiman.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Responsif & Ringan</h3>
+                    <p>Akses via desktop atau smartphone tanpa instalasi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>Tentang ZPPI Nusantara</h2>
+                <p>Dashboard ini dikembangkan untuk membantu nelayan, koperasi, dan Dinas Perikanan dalam menentukan wilayah tangkap yang potensial berdasarkan data satelit dan model oseanografi sederhana.</p>
+                <p>Data yang digunakan berasal dari layanan publik: NOAA SST, simulasi klorofil (atau bisa diintegrasikan dengan Copernicus Marine Service), dan titik sampling di 11 WPP Indonesia. Deteksi upwelling menggunakan algoritma anomali suhu dan klorofil tinggi.</p>
+                <div class="tech-stack">
+                    <span>Leaflet.js</span>
+                    <span>JavaScript</span>
+                    <span>NOAA WMS</span>
+                    <span>GitHub Pages</span>
+                </div>
+                <a href="dashboard.html" class="btn primary">Jelajahi Dashboard <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="about-image">
+                <img src="https://placehold.co/400x300/0a2f44/white?text=Wilayah+Perairan+Indonesia" alt="Peta Indonesia">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ZPPI Nusantara. Data simulasi & satelit publik. <br>Dikembangkan untuk ketahanan pangan dan kesejahteraan nelayan Indonesia.</p>
+            <div class="social">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
